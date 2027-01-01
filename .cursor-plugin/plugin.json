@@ -1,0 +1,18 @@
+{
+  "name": "clawifi",
+  "displayName": "Clawifi",
+  "version": "0.1.0",
+  "description": "Web access for your agent in five read-only tools: search the web, read pages and PDFs, map and crawl sites, and extract named fields. Ask a page a question and get back only the passages that answer it, with their source.",
+  "author": {
+    "name": "ReARC Labs Inc.",
+    "email": "support@clawifi.dev",
+    "url": "https://rearclabs.com"
+  },
+  "homepage": "https://clawifi.dev",
+  "repository": "https://github.com/ReARCLabs/clawifi-grok-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": ["clawifi", "web-search", "web-scraping", "pdf", "crawl", "research", "mcp"],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}

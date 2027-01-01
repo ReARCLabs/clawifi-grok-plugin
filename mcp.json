@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "clawifi": {
+      "type": "http",
+      "url": "https://api.clawifi.dev/mcp"
+    }
+  }
+}
