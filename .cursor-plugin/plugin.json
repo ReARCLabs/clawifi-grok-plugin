@@ -1,7 +1,7 @@
 {
   "name": "clawifi",
   "displayName": "Clawifi",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Web access for your agent in five read-only tools: search the web, read pages and PDFs, map and crawl sites, and extract named fields. Ask a page a question and get back only the passages that answer it, with their source.",
   "author": {
     "name": "ReARC Labs Inc.",

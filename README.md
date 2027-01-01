@@ -6,7 +6,7 @@ Web access for your agent. [Clawifi](https://clawifi.dev/?utm_source=github&utm_
 
 ## What's in the plugin
 
-- **MCP server:** the hosted Clawifi server at `https://api.clawifi.dev/mcp`. It signs in with OAuth in your browser, so no API key goes into any config file.
+- **MCP server:** the hosted Clawifi server at `https://api.clawifi.dev/mcp?login`. It asks you to sign in with OAuth in your browser when it connects, so no API key goes into any config file.
 - **Skill:** `clawifi-web` tells the agent which tool fits which request, and to check the price before a large call.
 
 ## Get started

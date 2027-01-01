@@ -2,7 +2,7 @@
   "mcpServers": {
     "clawifi": {
       "type": "http",
-      "url": "https://api.clawifi.dev/mcp"
+      "url": "https://api.clawifi.dev/mcp?login"
     }
   }
 }
